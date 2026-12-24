@@ -5,7 +5,8 @@ versions of themselves. It is shared by [etebase-rs](https://github.com/etesync/
 [etebase-js](https://github.com/etesync/etebase-js), which include this repository as a git
 submodule.
 
-- `primitives/` holds values recorded from libsodium for every crypto operation Etebase uses.
+- `primitives/` holds values recorded from libsodium for every crypto operation Etebase uses, and
+  from etebase-rs where it differs.
 - `recordings/` holds accounts, collections and items that a version of Etebase wrote, along with a
   server's responses for reading them, so that they can be read again without a server.
 
@@ -74,7 +75,9 @@ The names are those of etebase-rs; etebase-js has the same operations under came
     must be ignored: the sender opens `cipher` with it.
   - `beforenm`: `crypto_box_beforenm(pubkey, privkey)` gives `shared`.
 - `randombytes.json`
-  - `deterministic`: `randombytes_deterministic(size, seed)` gives `output`.
+  - `deterministic`: `randombytes_deterministic(size, seed)` gives `output`. This is etebase-rs's
+    version, which isn't libsodium's: the XChaCha20 keystream with `seed` as the key and
+    `LibsodiumDRG` followed by 12 zero bytes as the nonce. libsodium's uses ChaCha20-IETF.
   - `uniform`: `randombytes_uniform(upper_bound)` gives `output` when the random 32 bit values it
     draws are `values`, all of which it must use. This needs a way to supply the random values,
     so it only applies to implementations of `randombytes_uniform` itself.
