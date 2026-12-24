@@ -1,0 +1,304 @@
+{
+  "generichash": [
+    {
+      "hash": "DldRwCblQ7Loqy6wYJnaodHl30d3j3eH-qtFzfEv46g",
+      "key_len": null,
+      "msg_len": 0
+    },
+    {
+      "hash": null,
+      "key_len": 0,
+      "msg_len": 0
+    },
+    {
+      "hash": null,
+      "key_len": 1,
+      "msg_len": 0
+    },
+    {
+      "hash": null,
+      "key_len": 15,
+      "msg_len": 0
+    },
+    {
+      "hash": "r08GGYS6ASUFRSnF9i5n-4oMRYBfFgbIwEDE0IUIxEE",
+      "key_len": 16,
+      "msg_len": 0
+    },
+    {
+      "hash": "ojZ9bQY4a45legvpsNp_oR3ImcPSZdJy5Fp3UZeieQ0",
+      "key_len": 17,
+      "msg_len": 0
+    },
+    {
+      "hash": "QVZEs2Yw-utTBaE4IGKlnDFLMeXSCHptalVFRfRhb7E",
+      "key_len": 32,
+      "msg_len": 0
+    },
+    {
+      "hash": "Fk4rHpE8IW0bpQ0hRxgJmPmqOFDqS7tjiEI2vXLkFMo",
+      "key_len": 63,
+      "msg_len": 0
+    },
+    {
+      "hash": "C9hLWQJQp_sW0u0wBX7q04_um4oeppMjJY64SdOG3-U",
+      "key_len": 64,
+      "msg_len": 0
+    },
+    {
+      "hash": null,
+      "key_len": 65,
+      "msg_len": 0
+    },
+    {
+      "hash": "vP1VRSfjFwit-_3KpGCSI4tFIzH5xDij-LLYkWSCUqI",
+      "key_len": null,
+      "msg_len": 1
+    },
+    {
+      "hash": null,
+      "key_len": 0,
+      "msg_len": 1
+    },
+    {
+      "hash": null,
+      "key_len": 1,
+      "msg_len": 1
+    },
+    {
+      "hash": null,
+      "key_len": 15,
+      "msg_len": 1
+    },
+    {
+      "hash": "IwHrcqhdObD6-9qYn7h477EhbZJd8r5Hfu64SL0w9XM",
+      "key_len": 16,
+      "msg_len": 1
+    },
+    {
+      "hash": "YwGF_r9BA16_-cxFKexMLgOCX39ygJ4XdojTdprX9w0",
+      "key_len": 17,
+      "msg_len": 1
+    },
+    {
+      "hash": "qxHWIPEM_gkFLdCgNRENO9FI9m9b_YGtWJsG2AC49iI",
+      "key_len": 32,
+      "msg_len": 1
+    },
+    {
+      "hash": "LqG-xVeVownD4NtdR46CmpavVX7C9EtnxoYslOqBMlg",
+      "key_len": 63,
+      "msg_len": 1
+    },
+    {
+      "hash": "bIhZm9evVWisHKLjjw2noQbRHVwEb9K-yQ9YY0MCyVQ",
+      "key_len": 64,
+      "msg_len": 1
+    },
+    {
+      "hash": null,
+      "key_len": 65,
+      "msg_len": 1
+    },
+    {
+      "hash": "NaCLPmJK5HFKmisovI-OyPlGcKiVlWcoTcfAy6xI5qQ",
+      "key_len": null,
+      "msg_len": 127
+    },
+    {
+      "hash": null,
+      "key_len": 0,
+      "msg_len": 127
+    },
+    {
+      "hash": null,
+      "key_len": 1,
+      "msg_len": 127
+    },
+    {
+      "hash": null,
+      "key_len": 15,
+      "msg_len": 127
+    },
+    {
+      "hash": "iQLDHhr8JH5rgU4THm7e0lbsQ3cI1Xk2nU8m6wpxYHc",
+      "key_len": 16,
+      "msg_len": 127
+    },
+    {
+      "hash": "PXUG4N-61MfKHHt1rkdjn5RnmTMVYXfjVY4MZxMQhhk",
+      "key_len": 17,
+      "msg_len": 127
+    },
+    {
+      "hash": "XMcdphS9R2Vdd17LkIiRsoDT7qPRCnk-b6WGKhLkHmU",
+      "key_len": 32,
+      "msg_len": 127
+    },
+    {
+      "hash": "qf1YE8nxUhpT91gEvTLgJEnmowfIyqGgM1Fu9bZK17g",
+      "key_len": 63,
+      "msg_len": 127
+    },
+    {
+      "hash": "w18pqlFR_moXPMHD7kdHA-W4p0LRiD5GGzufd-z3VQA",
+      "key_len": 64,
+      "msg_len": 127
+    },
+    {
+      "hash": null,
+      "key_len": 65,
+      "msg_len": 127
+    },
+    {
+      "hash": "66s0Jh5h1V4dzk98At_YzZfyAQE8Sica1MJfUuDy8nA",
+      "key_len": null,
+      "msg_len": 128
+    },
+    {
+      "hash": null,
+      "key_len": 0,
+      "msg_len": 128
+    },
+    {
+      "hash": null,
+      "key_len": 1,
+      "msg_len": 128
+    },
+    {
+      "hash": null,
+      "key_len": 15,
+      "msg_len": 128
+    },
+    {
+      "hash": "7UeCJ25ApFXCba_t0uKw1zK2UKn8Rw3_Yr3Ox3fEopw",
+      "key_len": 16,
+      "msg_len": 128
+    },
+    {
+      "hash": "LMVEXSpYM97t_C4QJqtYOqLkTiRsMoq3pInJnUBeZ7k",
+      "key_len": 17,
+      "msg_len": 128
+    },
+    {
+      "hash": "P_dIUPFNkHHCTN4H0HFm5y5Fxe49fcG1lXf0YWMGvrg",
+      "key_len": 32,
+      "msg_len": 128
+    },
+    {
+      "hash": "uDouwn0NnIEEoi67-mOS13jEU4uaQyagU50kd45vcZU",
+      "key_len": 63,
+      "msg_len": 128
+    },
+    {
+      "hash": "kxa_RjueO-u7fOPNySIO57GjLslFa7ZKliDpa-AWkoc",
+      "key_len": 64,
+      "msg_len": 128
+    },
+    {
+      "hash": null,
+      "key_len": 65,
+      "msg_len": 128
+    },
+    {
+      "hash": "wfFlxLTFeoSIJiSGH6cq1y6EiriF3NYmT2SqPV19ihs",
+      "key_len": null,
+      "msg_len": 129
+    },
+    {
+      "hash": null,
+      "key_len": 0,
+      "msg_len": 129
+    },
+    {
+      "hash": null,
+      "key_len": 1,
+      "msg_len": 129
+    },
+    {
+      "hash": null,
+      "key_len": 15,
+      "msg_len": 129
+    },
+    {
+      "hash": "K_gWfgdXRj4tFjyhBwlwD-U0gGy2xcuv08_tSt6YIMg",
+      "key_len": 16,
+      "msg_len": 129
+    },
+    {
+      "hash": "3stTFY02jNdN3Ik8t_hJEihBgTESifC49F0xkow-dVs",
+      "key_len": 17,
+      "msg_len": 129
+    },
+    {
+      "hash": "YUFF73q1TAUFzazVPE8VPsEygaosAQeM9uEilCtOfds",
+      "key_len": 32,
+      "msg_len": 129
+    },
+    {
+      "hash": "oFLaAp9yJUGCIq9kWvYp_DFKm_U7DjN_V2Q9--M0cxI",
+      "key_len": 63,
+      "msg_len": 129
+    },
+    {
+      "hash": "rmymzgYq--osBuaguJ5VmbXrGLXxRXBqDvveIyyy7UA",
+      "key_len": 64,
+      "msg_len": 129
+    },
+    {
+      "hash": null,
+      "key_len": 65,
+      "msg_len": 129
+    },
+    {
+      "hash": "N9ICE5q8KYpW5wJveLneXbBTGpzaY7s0VxUbUkzCOoA",
+      "key_len": null,
+      "msg_len": 1000
+    },
+    {
+      "hash": null,
+      "key_len": 0,
+      "msg_len": 1000
+    },
+    {
+      "hash": null,
+      "key_len": 1,
+      "msg_len": 1000
+    },
+    {
+      "hash": null,
+      "key_len": 15,
+      "msg_len": 1000
+    },
+    {
+      "hash": "_NSxH9VRRqMXivKc2b9MP9PiF3YtmUdMBTPpgKN_5ZA",
+      "key_len": 16,
+      "msg_len": 1000
+    },
+    {
+      "hash": "WjMi5NroP0adYtMAv7rq734-pSSIoFAE5Zvt0pf9hWs",
+      "key_len": 17,
+      "msg_len": 1000
+    },
+    {
+      "hash": "80HmVZi3BwOEge8uR1rxIprv-XMmGIcLq6TNc1Wyeoc",
+      "key_len": 32,
+      "msg_len": 1000
+    },
+    {
+      "hash": "nVKW6AKjnPMQ_3yRuKsNb27u7o-Ni754ADAciy2jIxY",
+      "key_len": 63,
+      "msg_len": 1000
+    },
+    {
+      "hash": "kErGR_HnGnZDuj_pJBK9aYxCwnrbMCOO_IM9ilCQb9I",
+      "key_len": 64,
+      "msg_len": 1000
+    },
+    {
+      "hash": null,
+      "key_len": 65,
+      "msg_len": 1000
+    }
+  ]
+}

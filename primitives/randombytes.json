@@ -1,0 +1,710 @@
+{
+  "deterministic": [
+    {
+      "output": "",
+      "seed": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "size": 0
+    },
+    {
+      "output": "BQ",
+      "seed": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "size": 1
+    },
+    {
+      "output": "BUPQgGluGEZoZA",
+      "seed": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "size": 10
+    },
+    {
+      "output": "BUPQgGluGEZoZJ-X_iuqa-w9PHOBdUT9wmdffz28BPJz8IT3PzFFagFq9jsyA1B8EHykJx9hoi4B7bq-0Lgw",
+      "seed": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "size": 63
+    },
+    {
+      "output": "BUPQgGluGEZoZJ-X_iuqa-w9PHOBdUT9wmdffz28BPJz8IT3PzFFagFq9jsyA1B8EHykJx9hoi4B7bq-0LgwNg",
+      "seed": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "size": 64
+    },
+    {
+      "output": "BUPQgGluGEZoZJ-X_iuqa-w9PHOBdUT9wmdffz28BPJz8IT3PzFFagFq9jsyA1B8EHykJx9hoi4B7bq-0LgwNp0",
+      "seed": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "size": 65
+    },
+    {
+      "output": "BUPQgGluGEZoZJ-X_iuqa-w9PHOBdUT9wmdffz28BPJz8IT3PzFFagFq9jsyA1B8EHykJx9hoi4B7bq-0LgwNp0b4OxDDmHrL5o1ZMnLf-DZPJMol10G-nybRxvsibmUC3zOOpu-F-XQW5XoHmMGxiOG0vEiTdKpqwkkYKMUbAqz9b_fDXa-OGjmV5NTNzjGd-3wmXN6e95mYKU0Yu43CQijZSbeYNXjV9Moz9h2ZHfudYw6jVsI2uKWC3uMyjGBderRZON1j1U",
+      "seed": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "size": 200
+    },
+    {
+      "output": "",
+      "seed": "KioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKio",
+      "size": 0
+    },
+    {
+      "output": "bw",
+      "seed": "KioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKio",
+      "size": 1
+    },
+    {
+      "output": "b3gZkcpN149Dew",
+      "seed": "KioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKio",
+      "size": 10
+    },
+    {
+      "output": "b3gZkcpN149De7QO9MgCCDk3OccRHI2yocNX4KPKiodFO6Yl1Pqb5wtyXnJ4Wcgas592h7PtnTXZwOz2PRBj",
+      "seed": "KioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKio",
+      "size": 63
+    },
+    {
+      "output": "b3gZkcpN149De7QO9MgCCDk3OccRHI2yocNX4KPKiodFO6Yl1Pqb5wtyXnJ4Wcgas592h7PtnTXZwOz2PRBjGg",
+      "seed": "KioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKio",
+      "size": 64
+    },
+    {
+      "output": "b3gZkcpN149De7QO9MgCCDk3OccRHI2yocNX4KPKiodFO6Yl1Pqb5wtyXnJ4Wcgas592h7PtnTXZwOz2PRBjGi4",
+      "seed": "KioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKio",
+      "size": 65
+    },
+    {
+      "output": "b3gZkcpN149De7QO9MgCCDk3OccRHI2yocNX4KPKiodFO6Yl1Pqb5wtyXnJ4Wcgas592h7PtnTXZwOz2PRBjGi5dgNcCkL-HV0Dcn377XHDXidgB2U9sAdSBqOAka67aleOgiJzbZpk4U0ztjIJwv9DZKj2rmRMAQF3kAV944j36CAY_HjePCyzX2hJTJzABp3_74OLA51Dqpy9gOWK7QIlNCqUPdRTohY1y_wTR8kud06p7q7Q2ce-EvynmB12478DDqx8-Pfk",
+      "seed": "KioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKio",
+      "size": 200
+    },
+    {
+      "output": "",
+      "seed": "8IZ8A2eFcy_xFhZLxiMUBw3d_kPR3JQQTFZUiVGvYAI",
+      "size": 0
+    },
+    {
+      "output": "jA",
+      "seed": "8IZ8A2eFcy_xFhZLxiMUBw3d_kPR3JQQTFZUiVGvYAI",
+      "size": 1
+    },
+    {
+      "output": "jLmontbCSw-MxA",
+      "seed": "8IZ8A2eFcy_xFhZLxiMUBw3d_kPR3JQQTFZUiVGvYAI",
+      "size": 10
+    },
+    {
+      "output": "jLmontbCSw-MxAtXVwd0qvSkVZsJ00tAw5h5pF2XXoL7k6eveG9Gmq9RkAHHnaJd3HJ56D1C2Ef7whspruNV",
+      "seed": "8IZ8A2eFcy_xFhZLxiMUBw3d_kPR3JQQTFZUiVGvYAI",
+      "size": 63
+    },
+    {
+      "output": "jLmontbCSw-MxAtXVwd0qvSkVZsJ00tAw5h5pF2XXoL7k6eveG9Gmq9RkAHHnaJd3HJ56D1C2Ef7whspruNVOA",
+      "seed": "8IZ8A2eFcy_xFhZLxiMUBw3d_kPR3JQQTFZUiVGvYAI",
+      "size": 64
+    },
+    {
+      "output": "jLmontbCSw-MxAtXVwd0qvSkVZsJ00tAw5h5pF2XXoL7k6eveG9Gmq9RkAHHnaJd3HJ56D1C2Ef7whspruNVOBk",
+      "seed": "8IZ8A2eFcy_xFhZLxiMUBw3d_kPR3JQQTFZUiVGvYAI",
+      "size": 65
+    },
+    {
+      "output": "jLmontbCSw-MxAtXVwd0qvSkVZsJ00tAw5h5pF2XXoL7k6eveG9Gmq9RkAHHnaJd3HJ56D1C2Ef7whspruNVOBnf_lTmevo9sA5OQJtIn4YUVmwI_ovMvRTNpmUm3uK4r1Xc2N6nuHWoT3WCpLYQavE-4OMNCQa8V8nuOqzLQwVIiWdUh9M1la6BA48peA2YNmtrJxmepYj2xg1GEEKNMw1P_A-w2IojXgfaeqVuazAUsMyKF5ZalXIrApBSa0Hlfy-5JJK-Vqs",
+      "seed": "8IZ8A2eFcy_xFhZLxiMUBw3d_kPR3JQQTFZUiVGvYAI",
+      "size": 200
+    },
+    {
+      "output": "6lYyAUlrm2qdmTZ5GbCIGhMgY8JP4LH3-hbeVeO43rc9spo1laR3v58gXGkSW6bK6YVe_aeiTOZlL_kwwIMTaU65DGRUCzwwf763KK9r6wvw9kRs6vzjygsxHKjkBWi1pZDuxdCQga1-9qTnBTAnSS7tRIY4-9sosO_wkKOVaQNRGi9mI5IhHpHW6tX-FhhDK87HcnoafTHT9MvkmFWkBjgSUu1lQ5dQKgkcitOocgE37Wa2fgjpBy7WdLb3V1hyn47tqBYF9UroCnbF2IRIRQ6d-uB2BJasGtazTfVvip04GHCZ_FAavmdke-2V1GA8JjSK0Kpg0D7GN0d2AWJlIC0qKJk4TTbiSqplIflo6AS-pNvr08SghgHiSFY178u8mXR1UEAEEBdZcvfWcINCijH7SYj4CFrclBelLwFbHXZUg0qA-nxwOz_yxUCGHubkCiO9yBOlIxEwykkNcbI2wZ3kBEUTQ1H6SQNUo83LE6Kgrjc0bSSVGTBxVNCQz7BkkQpm1gbOsuZ6Lrnd126BGFnVJn6SqASqOjcKeMPmG3lYxagKU7DlmhRKcjq6X9w7Qx_BXs9IhD1LEPW7e46QZXSOssJMb3FVfnvjjbLOY6i20xKkNP5QMxGyUUFWAwZmiq1C2yaovbSINk1fIGEYDjmF_4X4FcQlKNsXdyNjecJikH9Lrfgo8Up1hkz-eJvmPg9AOF20rvE1_btctGfaL4dutp7h3Bom65J6GLoRcA19z0VnIcxQuVZ7Jn-MuflrKLJeYw0hbi4VgkPcoGvdVVle7agcdNCpTYDSzZzjhg9PBjjcX5Ix7M768KtufYxHhl5PVlT2YzaPPGz1AZcoEid3T_p7KHthUh89T8aoYP1o8By9esGo28rNbN2va0PL9v09nr7OMFeWEjZekm7P6c_GwGfj2VAoK9Bh92Ny95zxRyGctpzHz220czBu6WxQqGpk5ByKPnSiZE1nEfJ3jHkQoAcA5fe4pYVDdzZABIeVkM15o8_p_5ePb0G5n2dad8M0uijaX9blKkMgyE2_nGvHXANf5qGKrencdPUrRJ50D22_HitOjt6WD39dgtIlgl_61hlb1OxwkybyxSmmrwvuICmlz1YMBJyrYUe2EGwh-bpcHYFCuwcQ6MFlQqObsXjcNFIcmMNmpS6k4K-Kiv1iaZAT9--er5LT6D2E5t-dWWTggsh4bToiUgTDHA434Ue1lBu7X_d6x47Dz8z7fpqsFjV2rc-N76_WX3BsgJvPVqUHcl_HIcONvKyqla5mJn_zM41pnZqRHInzZAxoF_D3LspVD_uxyD9qFfOIkSKdNXT_p0YeLw",
+      "seed": "l9kMdy7NPKbCGjpT1qGnRdpDciV3NRn4-dP62mAgp8c",
+      "size": 1000
+    }
+  ],
+  "uniform": [
+    {
+      "output": 0,
+      "upper_bound": 0,
+      "values": []
+    },
+    {
+      "output": 0,
+      "upper_bound": 0,
+      "values": []
+    },
+    {
+      "output": 0,
+      "upper_bound": 0,
+      "values": []
+    },
+    {
+      "output": 0,
+      "upper_bound": 0,
+      "values": []
+    },
+    {
+      "output": 0,
+      "upper_bound": 0,
+      "values": []
+    },
+    {
+      "output": 0,
+      "upper_bound": 0,
+      "values": []
+    },
+    {
+      "output": 0,
+      "upper_bound": 0,
+      "values": []
+    },
+    {
+      "output": 0,
+      "upper_bound": 0,
+      "values": []
+    },
+    {
+      "output": 0,
+      "upper_bound": 1,
+      "values": []
+    },
+    {
+      "output": 0,
+      "upper_bound": 1,
+      "values": []
+    },
+    {
+      "output": 0,
+      "upper_bound": 1,
+      "values": []
+    },
+    {
+      "output": 0,
+      "upper_bound": 1,
+      "values": []
+    },
+    {
+      "output": 0,
+      "upper_bound": 1,
+      "values": []
+    },
+    {
+      "output": 0,
+      "upper_bound": 1,
+      "values": []
+    },
+    {
+      "output": 0,
+      "upper_bound": 1,
+      "values": []
+    },
+    {
+      "output": 0,
+      "upper_bound": 1,
+      "values": []
+    },
+    {
+      "output": 1,
+      "upper_bound": 2,
+      "values": [
+        2768081659
+      ]
+    },
+    {
+      "output": 1,
+      "upper_bound": 2,
+      "values": [
+        934270343
+      ]
+    },
+    {
+      "output": 1,
+      "upper_bound": 2,
+      "values": [
+        953541863
+      ]
+    },
+    {
+      "output": 0,
+      "upper_bound": 2,
+      "values": [
+        3213401920
+      ]
+    },
+    {
+      "output": 0,
+      "upper_bound": 2,
+      "values": [
+        977141164
+      ]
+    },
+    {
+      "output": 0,
+      "upper_bound": 2,
+      "values": [
+        2264530380
+      ]
+    },
+    {
+      "output": 1,
+      "upper_bound": 2,
+      "values": [
+        3410833623
+      ]
+    },
+    {
+      "output": 1,
+      "upper_bound": 2,
+      "values": [
+        158273499
+      ]
+    },
+    {
+      "output": 1,
+      "upper_bound": 3,
+      "values": [
+        975927811
+      ]
+    },
+    {
+      "output": 1,
+      "upper_bound": 3,
+      "values": [
+        715972978
+      ]
+    },
+    {
+      "output": 1,
+      "upper_bound": 3,
+      "values": [
+        1718813407
+      ]
+    },
+    {
+      "output": 1,
+      "upper_bound": 3,
+      "values": [
+        2578806898
+      ]
+    },
+    {
+      "output": 1,
+      "upper_bound": 3,
+      "values": [
+        3349270030
+      ]
+    },
+    {
+      "output": 2,
+      "upper_bound": 3,
+      "values": [
+        3044814254
+      ]
+    },
+    {
+      "output": 2,
+      "upper_bound": 3,
+      "values": [
+        3405563642
+      ]
+    },
+    {
+      "output": 2,
+      "upper_bound": 3,
+      "values": [
+        1002374732
+      ]
+    },
+    {
+      "output": 3,
+      "upper_bound": 10,
+      "values": [
+        941822863
+      ]
+    },
+    {
+      "output": 1,
+      "upper_bound": 10,
+      "values": [
+        3633513071
+      ]
+    },
+    {
+      "output": 4,
+      "upper_bound": 10,
+      "values": [
+        3043746394
+      ]
+    },
+    {
+      "output": 8,
+      "upper_bound": 10,
+      "values": [
+        3378387148
+      ]
+    },
+    {
+      "output": 3,
+      "upper_bound": 10,
+      "values": [
+        4203726883
+      ]
+    },
+    {
+      "output": 0,
+      "upper_bound": 10,
+      "values": [
+        2873886390
+      ]
+    },
+    {
+      "output": 2,
+      "upper_bound": 10,
+      "values": [
+        664016232
+      ]
+    },
+    {
+      "output": 7,
+      "upper_bound": 10,
+      "values": [
+        1342138767
+      ]
+    },
+    {
+      "output": 327,
+      "upper_bound": 1000,
+      "values": [
+        1628457327
+      ]
+    },
+    {
+      "output": 593,
+      "upper_bound": 1000,
+      "values": [
+        3848385593
+      ]
+    },
+    {
+      "output": 563,
+      "upper_bound": 1000,
+      "values": [
+        266836563
+      ]
+    },
+    {
+      "output": 229,
+      "upper_bound": 1000,
+      "values": [
+        3949630229
+      ]
+    },
+    {
+      "output": 730,
+      "upper_bound": 1000,
+      "values": [
+        1052977730
+      ]
+    },
+    {
+      "output": 813,
+      "upper_bound": 1000,
+      "values": [
+        2371939813
+      ]
+    },
+    {
+      "output": 607,
+      "upper_bound": 1000,
+      "values": [
+        2344072607
+      ]
+    },
+    {
+      "output": 39,
+      "upper_bound": 1000,
+      "values": [
+        475992039
+      ]
+    },
+    {
+      "output": 1628866884,
+      "upper_bound": 2147483648,
+      "values": [
+        1628866884
+      ]
+    },
+    {
+      "output": 513182594,
+      "upper_bound": 2147483648,
+      "values": [
+        513182594
+      ]
+    },
+    {
+      "output": 452597204,
+      "upper_bound": 2147483648,
+      "values": [
+        452597204
+      ]
+    },
+    {
+      "output": 1130939156,
+      "upper_bound": 2147483648,
+      "values": [
+        1130939156
+      ]
+    },
+    {
+      "output": 1325526002,
+      "upper_bound": 2147483648,
+      "values": [
+        3473009650
+      ]
+    },
+    {
+      "output": 1181078164,
+      "upper_bound": 2147483648,
+      "values": [
+        3328561812
+      ]
+    },
+    {
+      "output": 1665138653,
+      "upper_bound": 2147483648,
+      "values": [
+        1665138653
+      ]
+    },
+    {
+      "output": 969428395,
+      "upper_bound": 2147483648,
+      "values": [
+        3116912043
+      ]
+    },
+    {
+      "output": 433188768,
+      "upper_bound": 2147483649,
+      "values": [
+        1287005487,
+        2580672417
+      ]
+    },
+    {
+      "output": 1449626559,
+      "upper_bound": 2147483649,
+      "values": [
+        223701204,
+        1087595146,
+        3597110208
+      ]
+    },
+    {
+      "output": 609209032,
+      "upper_bound": 2147483649,
+      "values": [
+        2130922197,
+        290409583,
+        2756692681
+      ]
+    },
+    {
+      "output": 1032126936,
+      "upper_bound": 2147483649,
+      "values": [
+        1915071209,
+        3179610585
+      ]
+    },
+    {
+      "output": 1310802707,
+      "upper_bound": 2147483649,
+      "values": [
+        3458286356
+      ]
+    },
+    {
+      "output": 410853536,
+      "upper_bound": 2147483649,
+      "values": [
+        2558337185
+      ]
+    },
+    {
+      "output": 1589642696,
+      "upper_bound": 2147483649,
+      "values": [
+        1232383216,
+        3737126345
+      ]
+    },
+    {
+      "output": 1294771969,
+      "upper_bound": 2147483649,
+      "values": [
+        3442255618
+      ]
+    },
+    {
+      "output": 2922981153,
+      "upper_bound": 3221225473,
+      "values": [
+        769926467,
+        2922981153
+      ]
+    },
+    {
+      "output": 513951459,
+      "upper_bound": 3221225473,
+      "values": [
+        3735176932
+      ]
+    },
+    {
+      "output": 120115514,
+      "upper_bound": 3221225473,
+      "values": [
+        593752982,
+        3341340987
+      ]
+    },
+    {
+      "output": 335719389,
+      "upper_bound": 3221225473,
+      "values": [
+        3556944862
+      ]
+    },
+    {
+      "output": 286972226,
+      "upper_bound": 3221225473,
+      "values": [
+        3508197699
+      ]
+    },
+    {
+      "output": 472997895,
+      "upper_bound": 3221225473,
+      "values": [
+        3694223368
+      ]
+    },
+    {
+      "output": 23403282,
+      "upper_bound": 3221225473,
+      "values": [
+        3244628755
+      ]
+    },
+    {
+      "output": 3207229940,
+      "upper_bound": 3221225473,
+      "values": [
+        547525235,
+        3207229940
+      ]
+    },
+    {
+      "output": 602592311,
+      "upper_bound": 4294967294,
+      "values": [
+        602592311
+      ]
+    },
+    {
+      "output": 330156293,
+      "upper_bound": 4294967294,
+      "values": [
+        330156293
+      ]
+    },
+    {
+      "output": 4026587254,
+      "upper_bound": 4294967294,
+      "values": [
+        4026587254
+      ]
+    },
+    {
+      "output": 2938161541,
+      "upper_bound": 4294967294,
+      "values": [
+        2938161541
+      ]
+    },
+    {
+      "output": 1857455774,
+      "upper_bound": 4294967294,
+      "values": [
+        1857455774
+      ]
+    },
+    {
+      "output": 4183993122,
+      "upper_bound": 4294967294,
+      "values": [
+        4183993122
+      ]
+    },
+    {
+      "output": 1847038024,
+      "upper_bound": 4294967294,
+      "values": [
+        1847038024
+      ]
+    },
+    {
+      "output": 3839341497,
+      "upper_bound": 4294967294,
+      "values": [
+        3839341497
+      ]
+    },
+    {
+      "output": 3701587058,
+      "upper_bound": 4294967295,
+      "values": [
+        3701587058
+      ]
+    },
+    {
+      "output": 3904205761,
+      "upper_bound": 4294967295,
+      "values": [
+        3904205761
+      ]
+    },
+    {
+      "output": 2734380785,
+      "upper_bound": 4294967295,
+      "values": [
+        2734380785
+      ]
+    },
+    {
+      "output": 1452030490,
+      "upper_bound": 4294967295,
+      "values": [
+        1452030490
+      ]
+    },
+    {
+      "output": 3463366647,
+      "upper_bound": 4294967295,
+      "values": [
+        3463366647
+      ]
+    },
+    {
+      "output": 3784059196,
+      "upper_bound": 4294967295,
+      "values": [
+        3784059196
+      ]
+    },
+    {
+      "output": 3046595974,
+      "upper_bound": 4294967295,
+      "values": [
+        3046595974
+      ]
+    },
+    {
+      "output": 3669021355,
+      "upper_bound": 4294967295,
+      "values": [
+        3669021355
+      ]
+    }
+  ]
+}

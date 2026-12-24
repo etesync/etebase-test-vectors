@@ -1,0 +1,192 @@
+{
+  "crypto_macs": [
+    {
+      "key": null,
+      "mac": "DldRwCblQ7Loqy6wYJnaodHl30d3j3eH-qtFzfEv46g",
+      "updates": []
+    },
+    {
+      "key": null,
+      "mac": "01qBDVxe8-w0ryS-oVk4nWZTydhTGUAjmqZtaBBsahc",
+      "updates": [
+        {
+          "len_prefix": false,
+          "msg_len": 4
+        }
+      ]
+    },
+    {
+      "key": null,
+      "mac": "RNj9fpTUeonRQEaUWTNOBBU7saYA2QBk9SDZHRQg564",
+      "updates": [
+        {
+          "len_prefix": false,
+          "msg_len": 4
+        },
+        {
+          "len_prefix": true,
+          "msg_len": 8
+        }
+      ]
+    },
+    {
+      "key": null,
+      "mac": "L0ukf22p2IVZhYERVQKQWjnfp0fP1xpxyV45fI5wO9o",
+      "updates": [
+        {
+          "len_prefix": true,
+          "msg_len": 0
+        },
+        {
+          "len_prefix": false,
+          "msg_len": 200
+        },
+        {
+          "len_prefix": true,
+          "msg_len": 1000
+        }
+      ]
+    },
+    {
+      "key": "0VEoyu--eAYpEZdc9Z3NnI_q6IgOzAijUxXxS0oi2CQ",
+      "mac": "ZHXJKQhgr2UAT8wYSRKU-3Fu_7rxsl1Onlac6BXn2Rg",
+      "updates": []
+    },
+    {
+      "key": "0VEoyu--eAYpEZdc9Z3NnI_q6IgOzAijUxXxS0oi2CQ",
+      "mac": "k2UHMKU9gpEiWp5dNkOnQCzXPYOFuXV9QxLF-G92l50",
+      "updates": [
+        {
+          "len_prefix": false,
+          "msg_len": 4
+        }
+      ]
+    },
+    {
+      "key": "0VEoyu--eAYpEZdc9Z3NnI_q6IgOzAijUxXxS0oi2CQ",
+      "mac": "J0TWoRQygpJVVkxNHpNLzFRIhQzji4Bl5eK4EwIm8Jw",
+      "updates": [
+        {
+          "len_prefix": false,
+          "msg_len": 4
+        },
+        {
+          "len_prefix": true,
+          "msg_len": 8
+        }
+      ]
+    },
+    {
+      "key": "0VEoyu--eAYpEZdc9Z3NnI_q6IgOzAijUxXxS0oi2CQ",
+      "mac": "d6Op1Qvzp1DmLZ7tBqS0SZiefwTqGBobHImzNid6xa0",
+      "updates": [
+        {
+          "len_prefix": true,
+          "msg_len": 0
+        },
+        {
+          "len_prefix": false,
+          "msg_len": 200
+        },
+        {
+          "len_prefix": true,
+          "msg_len": 1000
+        }
+      ]
+    },
+    {
+      "key": "v50K3WCn68pTL51IVBiqvQ",
+      "mac": "pUpyMUBvTbt8b3DbfbE7fMpDsr3cxWfXoAmPJ_PODbc",
+      "updates": []
+    },
+    {
+      "key": "v50K3WCn68pTL51IVBiqvQ",
+      "mac": "F-_Kt860xMV-6GMJ_Y9jd4bvWNQarZ8jiTyoRQS1ZWw",
+      "updates": [
+        {
+          "len_prefix": false,
+          "msg_len": 4
+        }
+      ]
+    },
+    {
+      "key": "v50K3WCn68pTL51IVBiqvQ",
+      "mac": "6bSmg6gv3OjugVrqcXH4uPOw-yIVev0Nc5yVjCTALhY",
+      "updates": [
+        {
+          "len_prefix": false,
+          "msg_len": 4
+        },
+        {
+          "len_prefix": true,
+          "msg_len": 8
+        }
+      ]
+    },
+    {
+      "key": "v50K3WCn68pTL51IVBiqvQ",
+      "mac": "Whys7c80pssf7kJXHt98cHDuKV4kX8yNklJLG77fEm0",
+      "updates": [
+        {
+          "len_prefix": true,
+          "msg_len": 0
+        },
+        {
+          "len_prefix": false,
+          "msg_len": 200
+        },
+        {
+          "len_prefix": true,
+          "msg_len": 1000
+        }
+      ]
+    },
+    {
+      "key": "YxE4-4_qXXNhhiBx7PLaHKb5EDAw4z6qYGuWAzf9nvB0NQBfAUhKU-KBGpVY52Tjvh096zZAD5VjfnMqMzzlmg",
+      "mac": "cJ4M3tLoGvjRaP7ZchNPfpNo3kEJQKInKhcD_1LzhV0",
+      "updates": []
+    },
+    {
+      "key": "YxE4-4_qXXNhhiBx7PLaHKb5EDAw4z6qYGuWAzf9nvB0NQBfAUhKU-KBGpVY52Tjvh096zZAD5VjfnMqMzzlmg",
+      "mac": "Uz_8_QeT6nLzHqrKynStuwrMgtzy8hcJ3i41zfkvL_0",
+      "updates": [
+        {
+          "len_prefix": false,
+          "msg_len": 4
+        }
+      ]
+    },
+    {
+      "key": "YxE4-4_qXXNhhiBx7PLaHKb5EDAw4z6qYGuWAzf9nvB0NQBfAUhKU-KBGpVY52Tjvh096zZAD5VjfnMqMzzlmg",
+      "mac": "1WklY63x6WcYEc3RFy21RzfCZS7rH7XQf3hoc2vv70g",
+      "updates": [
+        {
+          "len_prefix": false,
+          "msg_len": 4
+        },
+        {
+          "len_prefix": true,
+          "msg_len": 8
+        }
+      ]
+    },
+    {
+      "key": "YxE4-4_qXXNhhiBx7PLaHKb5EDAw4z6qYGuWAzf9nvB0NQBfAUhKU-KBGpVY52Tjvh096zZAD5VjfnMqMzzlmg",
+      "mac": "e9e6bPgP7nrrMpw1K1_Dl6Vd9UQ50J0pJqPCnsUNa8s",
+      "updates": [
+        {
+          "len_prefix": true,
+          "msg_len": 0
+        },
+        {
+          "len_prefix": false,
+          "msg_len": 200
+        },
+        {
+          "len_prefix": true,
+          "msg_len": 1000
+        }
+      ]
+    }
+  ]
+}

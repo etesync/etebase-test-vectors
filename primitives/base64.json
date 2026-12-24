@@ -1,0 +1,218 @@
+{
+  "decode": [
+    {
+      "input": "",
+      "output": []
+    },
+    {
+      "input": "A",
+      "output": null
+    },
+    {
+      "input": "AA",
+      "output": [
+        0
+      ]
+    },
+    {
+      "input": "AAA",
+      "output": [
+        0,
+        0
+      ]
+    },
+    {
+      "input": "AAAA",
+      "output": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "input": "AAAAA",
+      "output": null
+    },
+    {
+      "input": "AAAAAA",
+      "output": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "input": "AAAAAB",
+      "output": null
+    },
+    {
+      "input": "AB",
+      "output": null
+    },
+    {
+      "input": "AQ",
+      "output": [
+        1
+      ]
+    },
+    {
+      "input": "AR",
+      "output": null
+    },
+    {
+      "input": "AAB",
+      "output": null
+    },
+    {
+      "input": "AAE",
+      "output": [
+        0,
+        1
+      ]
+    },
+    {
+      "input": "SGVsbG8_IFdvcmxkIQ",
+      "output": [
+        72,
+        101,
+        108,
+        108,
+        111,
+        63,
+        32,
+        87,
+        111,
+        114,
+        108,
+        100,
+        33
+      ]
+    },
+    {
+      "input": "SGVsbG8/IFdvcmxkIQ",
+      "output": null
+    },
+    {
+      "input": "SGVsbG8-",
+      "output": [
+        72,
+        101,
+        108,
+        108,
+        111,
+        62
+      ]
+    },
+    {
+      "input": "SGVsbG8+",
+      "output": null
+    },
+    {
+      "input": "-_-_",
+      "output": [
+        251,
+        255,
+        191
+      ]
+    },
+    {
+      "input": "AA==",
+      "output": null
+    },
+    {
+      "input": "AA=",
+      "output": null
+    },
+    {
+      "input": "AAA=",
+      "output": null
+    },
+    {
+      "input": "A A",
+      "output": null
+    },
+    {
+      "input": " AAAA",
+      "output": null
+    },
+    {
+      "input": "AAAA\n",
+      "output": null
+    },
+    {
+      "input": "AA\nAA",
+      "output": null
+    },
+    {
+      "input": "AB==",
+      "output": null
+    },
+    {
+      "input": "////",
+      "output": null
+    },
+    {
+      "input": "____",
+      "output": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "input": "AAAA====",
+      "output": null
+    },
+    {
+      "input": "=",
+      "output": null
+    },
+    {
+      "input": "AA.A",
+      "output": null
+    }
+  ],
+  "encode": [
+    {
+      "msg_len": 0,
+      "output": ""
+    },
+    {
+      "msg_len": 1,
+      "output": "OQ"
+    },
+    {
+      "msg_len": 2,
+      "output": "OUE"
+    },
+    {
+      "msg_len": 3,
+      "output": "OUGL"
+    },
+    {
+      "msg_len": 4,
+      "output": "OUGLdg"
+    },
+    {
+      "msg_len": 5,
+      "output": "OUGLdjU"
+    },
+    {
+      "msg_len": 6,
+      "output": "OUGLdjX4"
+    },
+    {
+      "msg_len": 7,
+      "output": "OUGLdjX4NA"
+    },
+    {
+      "msg_len": 32,
+      "output": "OUGLdjX4NDrs9lPjvUSCew_h6oLRukYqTfqKQZPlHJ4"
+    },
+    {
+      "msg_len": 100,
+      "output": "OUGLdjX4NDrs9lPjvUSCew_h6oLRukYqTfqKQZPlHJ7gGe98K5vPYqSh3Le4xvs0C9N-pB7E961RoxW0XTAdgJJvABmH0GeSucbFrvMcQe_jUN0ueLz7X5TNDv3n00iM-vjqVQ"
+    }
+  ]
+}
