@@ -114,7 +114,8 @@ The names are those of etebase-rs; etebase-js has the same operations under came
 
 ## Recordings
 
-Each directory in `recordings/` is one recording, named after what wrote it. It holds four files.
+Each directory in `recordings/` is one recording, named after what wrote it. It holds four files,
+and caches that other libraries saved from it.
 
 ### `scenario.json`
 
@@ -174,7 +175,7 @@ content, deleted flag and chunk count when given, and verifies it.
 
 Any order of requests works, as long as the same requests are made.
 
-### `sessions.json` and `caches.json`
+### `sessions.json` and the caches
 
 Saved for reading without a server:
 
@@ -183,10 +184,19 @@ Saved for reading without a server:
 - `caches.json`: cached collections and items, each with `user`, `kind` (`collection` or `item`),
   `collection_uid`, `with_content` (whether it was saved with its content) and `data`. Load each
   with the matching user's restored account, and check it as above. An item is loaded with the
-  item manager of its collection, which always comes earlier in the file.
+  item manager of its collection, which always comes earlier in the file. An object saved without
+  its content may be missing it, and then its content isn't checked.
+- `caches-<library>.json`, such as `caches-etebase-js.json`: the same, but saved by that library
+  after reading the recording, with the restored sessions.
+
+Each library has its own cache format, so a library only loads the caches it saved: those in
+`caches.json` if it made the recording, and those in its own `caches-<library>.json`.
 
 ### Adding a recording
 
 etebase-rs writes one with `tests/real_world/generate.rs`; see the instructions at its top. It
 needs an [Etebase test server](https://hub.docker.com/r/etesync/test-server). A recording from
 another implementation should follow the same format, but it can have its own scenario.
+
+etebase-js writes `caches-etebase-js.json` for every recording with
+`ETEBASE_WRITE_CACHES=1 npx vitest run src/Recordings.test.ts`.
